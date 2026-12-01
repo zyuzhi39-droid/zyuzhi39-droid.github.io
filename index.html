@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c69">
+  <meta name="description" content="二喵，一名生活在武汉的民谣歌手。把日子唱成歌，把温暖留给你。在简单的旋律里，遇见日常、真诚与陪伴。">
+  <title>二喵 — 把温暖唱给你听</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/ABCDiatype-Medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#music">跳转到正文</a>
+  <div class="intro" aria-hidden="true"><span>二喵 · 民谣歌手</span><span class="intro-caption">把温暖唱给你听</span><div class="sound-wave"><i></i><i></i><i></i><i></i><i></i></div><span id="load-progress">0%</span></div>
+  <header class="site-header">
+    <div class="artist-brand"><strong>二喵</strong><span>民谣歌手</span></div>
+    <p class="artist-location">中国 · 湖北 · 武汉</p>
+  </header>
+
+  <main>
+    <div class="story" id="home">
+      <div class="scene-background"></div>
+      <div class="scene" id="scene" role="img" aria-label="戴鸭舌帽、怀抱木吉他的音乐人三维雕塑，可拖动旋转"><canvas id="portrait"></canvas><img class="portrait-fallback" src="assets/ermiao-live.jpg" alt="二喵戴着鸭舌帽，抱着吉他演出" hidden></div>
+      <section class="hero" aria-labelledby="hero-title">
+        <h1 class="hero-title" id="hero-title"><span>中国</span><i aria-hidden="true"></i><span>湖北</span></h1>
+        <dl class="hero-facts">
+          <div><dt>出生日期</dt><dd>1998 年 10 月 26 日</dd></div>
+          <div><dt>体重</dt><dd>130 斤</dd></div>
+          <div><dt>国籍</dt><dd>中国</dd></div>
+          <div><dt>身高</dt><dd>一米七五</dd></div>
+          <div><dt>现居地</dt><dd>武汉</dd></div>
+        </dl>
+      </section>
+      <section class="court-section" id="music" aria-labelledby="music-title">
+        <div class="court-content reveal"><p class="eyebrow">二喵 · 温暖治愈系民谣</p><h2 id="music-title">唱给<br><span>生活</span></h2><p>我是二喵，一名生活在武汉的民谣歌手。把平凡日子里的心事，轻轻唱给你听。</p><a class="discover" href="#about">认识二喵 <span class="button-icon" aria-hidden="true">+</span></a></div>
+        <a class="scroll-prompt" href="#about"><span>向下滚动<br>慢慢认识我</span><span class="scroll-track" aria-hidden="true"></span></a>
+      </section>
+    </div>
+
+    <section class="off-court section-pad" id="about" aria-labelledby="about-title">
+      <div class="section-heading reveal"><p class="eyebrow">一把吉他，一段日常</p><h2 id="about-title">音乐 <span>与我</span></h2></div>
+      <div class="off-intro reveal"><p>喜欢民谣里真诚而朴素的表达。那些没有说出口的想念、偶然遇见的温柔，都可以慢慢唱成一段旋律。</p><a class="discover" href="#inspiration">寻找灵感 <span class="button-icon" aria-hidden="true">+</span></a></div>
+      <div class="photo-strip" id="moments" aria-label="二喵的演出与生活照片">
+        <figure class="photo photo-one"><img src="assets/ermiao-seaside.jpg" alt="二喵在海边的生活照片" loading="lazy"></figure>
+        <figure class="photo photo-two"><img src="assets/ermiao-live.jpg" alt="二喵抱着吉他，与乐手一起演出" loading="lazy"></figure>
+        <figure class="photo photo-three"><img src="assets/ermiao-singing.jpg" alt="二喵戴着鸭舌帽，在麦克风前弹唱" loading="lazy"></figure>
+        <figure class="photo photo-four"><img src="assets/ermiao-wuhan.jpg" alt="武汉江面上的桥梁与城市风景" loading="lazy"></figure>
+      </div>
+      <div class="statement reveal"><span class="eyebrow">想对你说</span><p>“愿我的歌，像忙碌生活里的一盏小灯。不催你赶路，只陪你慢慢走。”</p><span class="signature">二喵</span></div>
+    </section>
+
+    <section class="family section-pad" id="inspiration" aria-labelledby="inspiration-title">
+      <div class="section-heading reveal"><p class="eyebrow">从生活里，拾起旋律</p><h2 id="inspiration-title">灵感<br><span>来处</span></h2><p class="family-intro">把生活听仔细，<br>再把温柔唱出来。</p></div>
+      <div class="family-grid">
+        <article class="family-card reveal"><img class="personal-live" src="assets/ermiao-live.jpg" alt="二喵抱着木吉他的演出现场" loading="lazy"><div class="family-label"><h3>一把<br><span>吉他</span></h3><button aria-expanded="false" aria-controls="guitar-story" aria-label="展开一把吉他的故事">+</button></div><div class="family-bio" id="guitar-story" hidden><p>喜欢木吉他自然的声音，也喜欢旋律中恰到好处的留白。对我来说，民谣可以很简单：真诚地唱，认真地听，让情绪找到它自己的位置。</p></div></article>
+        <article class="family-card reveal"><img src="assets/ermiao-wuhan.jpg" alt="武汉的桥梁与江岸风景" loading="lazy"><div class="family-label"><h3>一城<br><span>烟火</span></h3><button aria-expanded="false" aria-controls="city-story" aria-label="展开一城烟火的故事">+</button></div><div class="family-bio" id="city-story" hidden><p>武汉是我现在生活的城市。街巷里的热闹、江边的晚风、归途中的灯火，都让平凡的一天有了值得记住的片刻。想把这些细碎的温暖，留在歌里。</p></div></article>
+        <article class="family-card reveal"><img class="personal-singing" src="assets/ermiao-singing.jpg" alt="二喵在麦克风前认真弹唱" loading="lazy"><div class="family-label"><h3>一份<br><span>陪伴</span></h3><button aria-expanded="false" aria-controls="company-story" aria-label="展开一份陪伴的故事">+</button></div><div class="family-bio" id="company-story" hidden><p>总有一些心事，很难用一句话说明白。我希望一段旋律能替你轻轻接住它。无论是疲惫的傍晚，还是安静的深夜，都愿你在歌声里，找到一点被理解的感觉。</p></div></article>
+      </div>
+    </section>
+
+    <section class="sponsors section-pad" id="for-you" aria-labelledby="for-you-title">
+      <div class="sponsor-heading reveal"><p>有些话，想借歌声慢慢说。<br>愿我们都能被平凡的日子温柔以待。</p><h2 id="for-you-title">写给<br><span>听歌的你</span></h2></div>
+      <div class="sponsor-grid">
+        <article class="sponsor-card letter-card"><img class="sponsor-photo" src="assets/ermiao-microphone.jpg" alt="" loading="lazy"><div class="letter-copy"><h3>给疲惫的你</h3><p>今天也辛苦了，<br>允许自己慢一点。</p></div><span>留一点空白</span></article>
+        <article class="sponsor-card letter-card"><img class="sponsor-photo" src="assets/ermiao-wuhan-sunset.jpg" alt="" loading="lazy"><div class="letter-copy"><h3>给想念的你</h3><p>把未说出口的话，<br>暂时交给晚风。</p></div><span>让心事有回响</span></article>
+        <article class="sponsor-card letter-card"><img class="sponsor-photo" src="assets/ermiao-guitar.jpg" alt="" loading="lazy"><div class="letter-copy"><h3>给赶路的你</h3><p>走得慢一些，<br>也会遇见好风景。</p></div><span>慢慢来，也很好</span></article>
+        <article class="sponsor-card letter-card"><img class="sponsor-photo" src="assets/ermiao-wuhan-sunset.jpg" alt="" loading="lazy"><div class="letter-copy"><h3>给平凡的你</h3><p>生活里的小小欢喜，<br>也值得认真收藏。</p></div><span>珍惜每个日常</span></article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer section-pad">
+    <p class="footer-quote reveal">把日子唱成歌，<br><span>把温暖留给你。</span></p>
+    <div class="footer-grid"><div class="footer-name">二喵<span>民谣歌手</span></div><p class="footer-about">一名生活在武汉的民谣歌手。<br>用简单的旋律，<br>唱出真实的心事。</p><div class="artist-details"><span>来自中国 · 湖北</span><span>现居武汉</span><span>温暖 · 治愈 · 民谣</span></div></div>
+    <div class="footer-bottom"><span>© 二喵 · 音乐与生活</span><span>慢慢听，慢慢相遇。</span><button id="back-top">返回顶部</button></div>
+  </footer>
+</body>
+</html>
