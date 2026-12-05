@@ -1,5 +1,14 @@
 ---
-name: 抖音直播录制·大冰的小屋
+name: douyin-live-recorder-dabing
+display_name: 抖音直播录制·大冰的小屋
+display_name_en: Douyin Live Recorder by Dabing
+description_zh: 在 Mac 上录制抖音直播画面和声音，保存带时间的弹幕和页面可见的观众数据。
+description_en: Record Douyin livestreams on macOS and save timestamped comments and visible audience metrics.
+author: 大冰的小屋
+examples_zh:
+  - 打开抖音直播录制工作台
+examples_en:
+  - Open the Douyin live recorder
 version: 1.0.0
 description: 在 Mac 上打开抖音直播录制工作台，保存直播窗口的画面和声音，并导出带时间戳的可见弹幕、在线人数和点赞，用于直播复盘。
 ---
